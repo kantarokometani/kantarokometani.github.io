@@ -112,6 +112,7 @@ body {
 
                     img {
                         width: 800px;
+                        max-width: 100%;
                         /* 親のliの幅いっぱいに広げる */
                         height: auto;
                         /* 縦横比を維持 */
@@ -138,6 +139,7 @@ body {
 
                 .youtube {
                     width: 800px;
+                    max-width: 100%;
                     padding: 8px 0;
                     aspect-ratio: 16 / 9;
 
